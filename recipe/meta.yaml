@@ -3,7 +3,7 @@
 
 package:
   name: r-ccapp
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2f59eed30c06608a8994af51affcb22d9651143a75aa2da236b640eb93264fc7
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
